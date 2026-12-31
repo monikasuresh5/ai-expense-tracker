@@ -1,3 +1,5 @@
+h1, h2, h3 { color: #111827; }
+input, select { background: #ffffff; color: #111827; }
 .container { max-width: 960px; margin: 0 auto; padding: 24px 16px 60px; }
 header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
 header h1 { font-size: 22px; margin: 0; }
